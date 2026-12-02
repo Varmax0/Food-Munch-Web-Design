@@ -11,10 +11,25 @@ Food Munch is a responsive, single-page restaurant website showcasing food optio
 - Social links and contact information in the footer
 - Responsive layouts for mobile and desktop screens
 
+## Screenshots
+
+### Hero
+
+![Food Munch hero section](screenshots/hero.png)
+
+### Features and menu
+
+![Why Choose Us and Explore Menu sections](screenshots/features-and-menu.png)
+
+### Healthy food and delivery
+
+![Healthy food and delivery/payment sections](screenshots/healthy-food-and-delivery.png)
+
 ## Project files
 
 - `Food Munch.html` — page structure and content
 - `Food Munch.css` — styling and responsive layout
+- `screenshots/` — website screenshots displayed above
 
 ## Run locally
 
